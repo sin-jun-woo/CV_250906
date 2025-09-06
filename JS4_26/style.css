@@ -1,0 +1,38 @@
+body {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background-color: #f9f3d2;
+  color: #333;
+  text-align: center;
+  padding: 20px;
+}
+
+h2 {
+  color: #d63447;
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: #fab005;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #fa8231;
+}
+
+p {
+  font-size: 18px;
+  color: #325288;
+}
+
+#current-date {
+  font-weight: bold;
+  color: #325288;
+}
